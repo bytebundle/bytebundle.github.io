@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command Prompt cheat sheet (free) – CMD commands for beginners · Byte Bundle</title>
+<meta name="description" content="A free Command Prompt cheat sheet for Windows 10 and 11: the most useful CMD commands, what each one does, the keys that save time and what the errors mean.">
+<meta property="og:title" content="Command Prompt cheat sheet – CMD commands for beginners">
+<meta property="og:description" content="The most useful CMD commands in plain English, from the free Byte Bundle course.">
+<meta property="og:image" content="https://bytebundle.github.io/assets/og-command-prompt.jpg">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.lesson { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin: 0 0 18px; }
+.lesson h3 { margin: 0 0 8px; font-size: 21px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.lesson .n { background: var(--yellow); color: #121318; border-radius: 9px; min-width: 32px; text-align: center; font-size: 18px; line-height: 32px; }
+.lesson .watch, .lesson .soon { margin-left: auto; font-size: 14px; font-weight: 600; }
+.lesson .soon { color: var(--muted); }
+.lesson .ln { margin: 0 0 8px; font-size: 15px; color: var(--muted); }
+.cmd { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4px 20px; padding: 9px 0; border-top: 1px solid var(--line); align-items: start; }
+.cmd p { margin: 0; }
+.cmd code, .cmd kbd { justify-self: start; color: var(--yellow); overflow-wrap: anywhere; }
+.cmd kbd { font: 700 15px 'Segoe UI', sans-serif; background: #f5f6fa; color: #14151b; border-radius: 7px; padding: 2px 12px; border-bottom: 3px solid #aeb4c6; }
+.warn { color: #ff9c9c; }
+@media (max-width: 600px) { .cmd { grid-template-columns: 1fr; } .lesson { padding: 16px; }
+  .lesson h3 { gap: 4px 12px; } .lesson .t { flex: 1; } .lesson .watch, .lesson .soon { width: 100%; margin: 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../assets/logo.png" alt="Byte Bundle logo">
+    <a class="brand" href="../">Byte <span>Bundle</span></a>
+    <nav><a href="../#tools">Tools</a><a href="https://www.youtube.com/@bytebundle">YouTube</a><a href="https://t.me/bytebundle">Telegram</a></nav>
+  </header>
+
+  <h1>Command Prompt <span class="accent">cheat sheet</span></h1>
+  <p class="lead">Every command from our free Command Prompt course, in plain English. It works on Windows 10 and 11.</p>
+
+  <div class="btns">
+    <a class="btn tg big" href="https://t.me/bytebundle">📄 Get the printable PDF on Telegram</a>
+    <a class="btn yt" href="https://www.youtube.com/@bytebundle">▶ Watch on YouTube</a>
+  </div>
+  <p class="note">To open Command Prompt: press the Windows key, type <code>cmd</code>, press Enter.</p>
+
+  <h2>Commands</h2>
+    <section class='lesson'>
+      <h3><span class='n'>1</span><span class='t'>Look around</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>echo Hello</code><p>Prints text. Later, it&#x27;s how your scripts talk to you.</p></div>
+      <div class='cmd'><code>dir</code><p>Lists the files and folders where you are.</p></div>
+      <div class='cmd'><code>cd Documents</code><p>Goes into a folder.</p></div>
+      <div class='cmd'><code>cd ..</code><p>Goes back up one folder.</p></div>
+      <div class='cmd'><code>cls</code><p>Clears the screen. Your files are not touched.</p></div>
+      <div class='cmd'><code>help</code><p>Lists many of the built-in commands.</p></div>
+      <div class='cmd'><code>dir /?</code><p>Explains one command. Works with almost all of them.</p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>2</span><span class='t'>Create, copy and move files</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>mkdir Photos</code><p>Creates a folder.</p></div>
+      <div class='cmd'><code>copy a.txt b.txt</code><p>Copies a file.</p></div>
+      <div class='cmd'><code>move a.txt Photos</code><p>Moves a file into a folder.</p></div>
+      <div class='cmd'><code>ren old.txt new.txt</code><p>Renames a file.</p></div>
+      <div class='cmd'><code>type notes.txt</code><p>Shows what&#x27;s inside a text file.</p></div>
+      <div class='cmd'><code>del a.txt</code><p>Deletes a file. <b class=warn>⚠️ Skips the Recycle Bin: there is no undo.</b></p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>3</span><span class='t'>What&#x27;s inside your PC</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>systeminfo</code><p>Windows version, memory, model of your PC and more.</p></div>
+      <div class='cmd'><code>hostname</code><p>The name of your PC.</p></div>
+      <div class='cmd'><code>ver</code><p>The Windows version number.</p></div>
+      <div class='cmd'><code>driverquery</code><p>Lists the installed drivers.</p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>4</span><span class='t'>Internet not working?</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>ipconfig</code><p>Shows your network settings.</p></div>
+      <div class='cmd'><code>ping google.com</code><p>Checks if a site answers, and how fast.</p></div>
+      <div class='cmd'><code>tracert google.com</code><p>Shows the path to a site, step by step.</p></div>
+      <div class='cmd'><code>nslookup google.com</code><p>Checks if names turn into addresses (DNS).</p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>5</span><span class='t'>Close a frozen program</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>tasklist</code><p>Lists everything that&#x27;s running.</p></div>
+      <div class='cmd'><code>tasklist | findstr /i notepad</code><p>Finds one program in that list.</p></div>
+      <div class='cmd'><code>taskkill /im notepad.exe</code><p>Asks a program to close.</p></div>
+      <div class='cmd'><code>taskkill /f /im notepad.exe</code><p>Forces it to close. <b class=warn>⚠️ Unsaved work is lost.</b></p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>6</span><span class='t'>Check and repair Windows</span><span class='soon'>video coming soon</span></h3>
+      <p class='ln'>These need Command Prompt opened with <b>Run as administrator</b>, and they can take a while.</p>
+      <div class='cmd'><code>chkdsk C:</code><p>Checks the drive, without changing anything.</p></div>
+      <div class='cmd'><code>sfc /scannow</code><p>Checks Windows system files and repairs damaged ones.</p></div>
+      <div class='cmd'><code>DISM /Online /Cleanup-Image /RestoreHealth</code><p>Repairs the copy of Windows files that sfc uses.</p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>7</span><span class='t'>Find any file</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>dir /s *.pdf</code><p>Finds files by name, in all the folders below.</p></div>
+      <div class='cmd'><code>findstr /s /i &quot;invoice&quot; *.txt</code><p>Finds text inside files.</p></div>
+      <div class='cmd'><code>where notepad</code><p>Shows where a program is.</p></div>
+      <div class='cmd'><code>tree /f</code><p>Draws your folders and files as a tree.</p></div>
+    </section>
+    <section class='lesson'>
+      <h3><span class='n'>8</span><span class='t'>Your first batch file</span><span class='soon'>video coming soon</span></h3>
+      <div class='cmd'><code>robocopy Documents D:\Backup /e</code><p>Copies a folder with everything inside. <b class=warn>⚠️ Don&#x27;t add /mir until you know it: it also deletes files in the destination.</b></p></div>
+      <div class='cmd'><code>set name=Alex</code><p>Saves a value.</p></div>
+      <div class='cmd'><code>echo %name%</code><p>Uses the saved value.</p></div>
+      <div class='cmd'><code>pause</code><p>Waits for a key, so you can read the result.</p></div>
+    </section>
+
+  <h2>Keys that save time</h2>
+    <section class="lesson">
+      <div class='cmd'><kbd>Tab</kbd><p>Finishes file and folder names. Press it again for the next match.</p></div>
+      <div class='cmd'><kbd>↑</kbd><p>Brings back your last command.</p></div>
+      <div class='cmd'><kbd>Ctrl + C</kbd><p>Stops the command that&#x27;s running.</p></div>
+      <div class='cmd'><kbd>Space bar</kbd><p>Next page, when it says “Press any key to continue”.</p></div>
+    </section>
+
+  <h2>The two errors you'll meet first</h2>
+    <section class="lesson">
+      <div class='cmd'><code>is not recognized as an internal or external command</code><p>Windows doesn&#x27;t know that word. Check the spelling.</p></div>
+      <div class='cmd'><code>The system cannot find the path specified</code><p>That folder isn&#x27;t here. Type dir to see what is.</p></div>
+    </section>
+
+  <h2>Before you copy commands from the internet</h2>
+  <ul class="check">
+    <li>Never run a command you don't understand: type its name followed by <code>/?</code> first</li>
+    <li>Try commands that change files in a test folder</li>
+    <li>If a file or folder name has spaces, put it in quotes: <code>cd "My Files"</code></li>
+  </ul>
+  <p class="note">Independent project, not affiliated with Microsoft. Windows is a trademark of Microsoft.</p>
+
+  <footer>Byte Bundle · This site uses no cookies and no tracking. ·
+    <a href="../">Home</a> · <a href="https://t.me/bytebundle">Telegram</a></footer>
+</div>
+</body>
+</html>
