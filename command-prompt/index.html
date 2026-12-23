@@ -38,7 +38,7 @@
   <p class="lead">Every command from our free Command Prompt course, in plain English. It works on Windows 10 and 11.</p>
 
   <div class="btns">
-    <a class="btn tg big" href="https://t.me/bytebundle/9">📄 Get the printable PDF on Telegram</a>
+    <a class="btn tg big" href="https://t.me/bytebundle/10">📄 Get the printable PDF on Telegram</a>
     <a class="btn yt" href="https://youtu.be/UdquwdZX4uI">▶ Watch lesson 1</a>
   </div>
   <p class="note">To open Command Prompt: press the Windows key, type <code>cmd</code>, press Enter.</p>
@@ -74,11 +74,14 @@
       <div class='cmd'><code>systeminfo &gt; mypc.txt</code><p>Saves the whole report in a text file. <b class=warn>⚠️ Look inside before you share it: it has your PC&#x27;s name and addresses.</b></p></div>
     </section>
     <section class='lesson'>
-      <h3><span class='n'>4</span><span class='t'>Internet not working?</span><span class='soon'>video coming soon</span></h3>
-      <div class='cmd'><code>ipconfig</code><p>Shows your network settings.</p></div>
-      <div class='cmd'><code>ping google.com</code><p>Checks if a site answers, and how fast.</p></div>
+      <h3><span class='n'>4</span><span class='t'>Internet not working?</span><a class='watch' href='https://youtu.be/bQr9bWhEL1Q'>▶ Watch the lesson</a></h3>
+      <div class='cmd'><code>ipconfig</code><p>Shows your connection. Default Gateway is your router.</p></div>
+      <div class='cmd'><code>ping 192.168.1.1</code><p>Checks if your router answers. Use your own Default Gateway.</p></div>
+      <div class='cmd'><code>ping 8.8.8.8</code><p>Checks if the internet answers, without using names.</p></div>
+      <div class='cmd'><code>ping google.com</code><p>Checks if a site answers, and how fast. <b class=warn>⚠️ Some sites ignore ping on purpose.</b></p></div>
       <div class='cmd'><code>tracert google.com</code><p>Shows the path to a site, step by step.</p></div>
       <div class='cmd'><code>nslookup google.com</code><p>Checks if names turn into addresses (DNS).</p></div>
+      <div class='cmd'><code>ipconfig /flushdns</code><p>Clears the saved DNS answers. Try it when names fail.</p></div>
     </section>
     <section class='lesson'>
       <h3><span class='n'>5</span><span class='t'>Close a frozen program</span><span class='soon'>video coming soon</span></h3>
@@ -86,6 +89,8 @@
       <div class='cmd'><code>tasklist | findstr /i notepad</code><p>Finds one program in that list.</p></div>
       <div class='cmd'><code>taskkill /im notepad.exe</code><p>Asks a program to close.</p></div>
       <div class='cmd'><code>taskkill /f /im notepad.exe</code><p>Forces it to close. <b class=warn>⚠️ Unsaved work is lost.</b></p></div>
+      <div class='cmd'><code>taskkill /f /im explorer.exe</code><p>Closes a frozen taskbar and desktop. <b class=warn>⚠️ Then type: start explorer</b></p></div>
+      <div class='cmd'><code>start explorer</code><p>Brings the taskbar and the desktop back.</p></div>
     </section>
     <section class='lesson'>
       <h3><span class='n'>6</span><span class='t'>Check and repair Windows</span><span class='soon'>video coming soon</span></h3>
